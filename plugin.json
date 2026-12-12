@@ -1,0 +1,31 @@
+{
+  "name": "postgres-readonly",
+  "version": "1.0.0",
+  "description": "Opt-in structured PostgreSQL inspection through a verified local psql binary; no arbitrary SQL.",
+  "author": "Aotus",
+  "license": "MIT",
+  "skills": "skills",
+  "mcp": ".mcp.json",
+  "aotus": {
+    "apps": [
+      "ide",
+      "agent",
+      "cli"
+    ],
+    "minVersions": {
+      "ide": "1.3.10",
+      "agent": "1.1.8",
+      "cli": "1.1.10"
+    },
+    "categories": [
+      "database",
+      "security"
+    ],
+    "icon": "icon.svg"
+  },
+  "homepage": "https://github.com/AotusAI/postgres-readonly",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AotusAI/postgres-readonly.git"
+  }
+}
